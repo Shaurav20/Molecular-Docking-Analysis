@@ -1,0 +1,396 @@
+MODEL 1
+REMARK VINA RESULT:    -6.465      0.000      0.000
+REMARK INTER + INTRA:          -8.318
+REMARK INTER:                  -7.599
+REMARK INTRA:                  -0.719
+REMARK UNBOUND:                -0.719
+REMARK  Name = 5TI
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C12_2  and  O18_20
+REMARK    2  A    between atoms: C7_7  and  C8_9
+REMARK    3  A    between atoms: C5_8  and  C6_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4  5TI A   1      17.548 -16.169  45.529  0.00  0.00    +0.000 C 
+ATOM      2  C3  5TI A   1      17.525 -16.192  44.053  0.00  0.00    +0.000 C 
+ATOM      3  C5  5TI A   1      16.156 -16.341  43.319  0.00  0.00    +0.000 C 
+ATOM      4  C1  5TI A   1      19.867 -15.914  45.498  0.00  0.00    +0.000 C 
+ATOM      5  C2  5TI A   1      18.742 -16.059  43.402  0.00  0.00    +0.000 C 
+ATOM      6  O19 5TI A   1      21.027 -15.785  46.200  0.00  0.00    +0.000 OA
+ATOM      7  O20 5TI A   1      16.397 -16.309  46.207  0.00  0.00    +0.000 OA
+ATOM      8  O17 5TI A   1      18.807 -16.063  42.040  0.00  0.00    +0.000 OA
+ATOM      9  N15 5TI A   1      19.883 -15.926  44.137  0.00  0.00    +0.000 NA
+ATOM     10  N16 5TI A   1      18.710 -16.035  46.192  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH   3  12
+ATOM     11  C7  5TI A   1      15.492 -14.573  41.793  0.00  0.00    +0.000 C 
+ATOM     12  C6  5TI A   1      15.412 -15.041  42.885  0.00  0.00    +0.000 C 
+BRANCH  11  16
+ATOM     13  C12 5TI A   1      16.758 -10.437  41.354  0.00  0.00    +0.000 A 
+ATOM     14  C11 5TI A   1      15.531 -10.859  40.848  0.00  0.00    +0.000 A 
+ATOM     15  C13 5TI A   1      17.586 -11.345  42.015  0.00  0.00    +0.000 A 
+ATOM     16  C8  5TI A   1      15.948 -13.093  41.648  0.00  0.00    +0.000 A 
+ATOM     17  C10 5TI A   1      17.179 -12.672  42.157  0.00  0.00    +0.000 A 
+ATOM     18  C9  5TI A   1      15.127 -12.182  40.993  0.00  0.00    +0.000 A 
+BRANCH  13  20
+ATOM     19  C14 5TI A   1      18.520  -8.795  40.966  0.00  0.00    +0.000 C 
+ATOM     20  O18 5TI A   1      17.145  -9.124  41.197  0.00  0.00    +0.000 OA
+ENDBRANCH  13  20
+ENDBRANCH  11  16
+ENDBRANCH   3  12
+TORSDOF 3
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.405      2.901      6.429
+REMARK INTER + INTRA:          -7.071
+REMARK INTER:                  -6.361
+REMARK INTRA:                  -0.710
+REMARK UNBOUND:                -0.719
+REMARK  Name = 5TI
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C12_2  and  O18_20
+REMARK    2  A    between atoms: C7_7  and  C8_9
+REMARK    3  A    between atoms: C5_8  and  C6_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4  5TI A   1      17.602 -11.969  39.379  0.00  0.00    +0.000 C 
+ATOM      2  C3  5TI A   1      16.301 -12.196  40.041  0.00  0.00    +0.000 C 
+ATOM      3  C5  5TI A   1      15.513 -13.506  39.732  0.00  0.00    +0.000 C 
+ATOM      4  C1  5TI A   1      17.827  -9.934  40.499  0.00  0.00    +0.000 C 
+ATOM      5  C2  5TI A   1      15.866 -11.219  40.923  0.00  0.00    +0.000 C 
+ATOM      6  O19 5TI A   1      18.567  -8.813  40.725  0.00  0.00    +0.000 OA
+ATOM      7  O20 5TI A   1      18.062 -12.878  38.504  0.00  0.00    +0.000 OA
+ATOM      8  O17 5TI A   1      14.678 -11.355  41.581  0.00  0.00    +0.000 OA
+ATOM      9  N15 5TI A   1      16.635 -10.112  41.130  0.00  0.00    +0.000 NA
+ATOM     10  N16 5TI A   1      18.310 -10.853  39.629  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH   3  12
+ATOM     11  C7  5TI A   1      15.284 -14.787  41.782  0.00  0.00    +0.000 C 
+ATOM     12  C6  5TI A   1      15.724 -14.728  40.678  0.00  0.00    +0.000 C 
+BRANCH  11  16
+ATOM     13  C12 5TI A   1      18.044 -15.535  45.058  0.00  0.00    +0.000 A 
+ATOM     14  C11 5TI A   1      18.353 -14.602  44.071  0.00  0.00    +0.000 A 
+ATOM     15  C13 5TI A   1      16.835 -16.230  45.002  0.00  0.00    +0.000 A 
+ATOM     16  C8  5TI A   1      16.262 -15.053  42.962  0.00  0.00    +0.000 A 
+ATOM     17  C10 5TI A   1      15.949 -15.989  43.951  0.00  0.00    +0.000 A 
+ATOM     18  C9  5TI A   1      17.467 -14.362  43.026  0.00  0.00    +0.000 A 
+BRANCH  13  20
+ATOM     19  C14 5TI A   1      20.336 -15.531  45.891  0.00  0.00    +0.000 C 
+ATOM     20  O18 5TI A   1      18.935 -15.763  46.082  0.00  0.00    +0.000 OA
+ENDBRANCH  13  20
+ENDBRANCH  11  16
+ENDBRANCH   3  12
+TORSDOF 3
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.346      1.541      2.030
+REMARK INTER + INTRA:          -7.002
+REMARK INTER:                  -6.555
+REMARK INTRA:                  -0.447
+REMARK UNBOUND:                -0.719
+REMARK  Name = 5TI
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C12_2  and  O18_20
+REMARK    2  A    between atoms: C7_7  and  C8_9
+REMARK    3  A    between atoms: C5_8  and  C6_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4  5TI A   1      17.404 -16.248  45.388  0.00  0.00    +0.000 C 
+ATOM      2  C3  5TI A   1      17.353 -16.202  43.913  0.00  0.00    +0.000 C 
+ATOM      3  C5  5TI A   1      15.969 -16.302  43.200  0.00  0.00    +0.000 C 
+ATOM      4  C1  5TI A   1      19.725 -16.017  45.324  0.00  0.00    +0.000 C 
+ATOM      5  C2  5TI A   1      18.559 -16.052  43.246  0.00  0.00    +0.000 C 
+ATOM      6  O19 5TI A   1      20.900 -15.932  46.008  0.00  0.00    +0.000 OA
+ATOM      7  O20 5TI A   1      16.265 -16.406  46.082  0.00  0.00    +0.000 OA
+ATOM      8  O17 5TI A   1      18.598 -15.994  41.884  0.00  0.00    +0.000 OA
+ATOM      9  N15 5TI A   1      19.715 -15.966  43.964  0.00  0.00    +0.000 NA
+ATOM     10  N16 5TI A   1      18.581 -16.157  46.034  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH   3  12
+ATOM     11  C7  5TI A   1      14.483 -14.869  41.923  0.00  0.00    +0.000 C 
+ATOM     12  C6  5TI A   1      15.232 -14.975  42.841  0.00  0.00    +0.000 C 
+BRANCH  11  16
+ATOM     13  C12 5TI A   1      15.226 -11.756  38.979  0.00  0.00    +0.000 A 
+ATOM     14  C11 5TI A   1      15.523 -11.545  40.323  0.00  0.00    +0.000 A 
+ATOM     15  C13 5TI A   1      14.694 -12.980  38.570  0.00  0.00    +0.000 A 
+ATOM     16  C8  5TI A   1      14.754 -13.763  40.862  0.00  0.00    +0.000 A 
+ATOM     17  C10 5TI A   1      14.457 -13.979  39.514  0.00  0.00    +0.000 A 
+ATOM     18  C9  5TI A   1      15.287 -12.544  41.263  0.00  0.00    +0.000 A 
+BRANCH  13  20
+ATOM     19  C14 5TI A   1      16.702 -10.038  38.074  0.00  0.00    +0.000 C 
+ATOM     20  O18 5TI A   1      15.461 -10.754  38.064  0.00  0.00    +0.000 OA
+ENDBRANCH  13  20
+ENDBRANCH  11  16
+ENDBRANCH   3  12
+TORSDOF 3
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.271     10.456     14.293
+REMARK INTER + INTRA:          -6.914
+REMARK INTER:                  -6.519
+REMARK INTRA:                  -0.395
+REMARK UNBOUND:                -0.719
+REMARK  Name = 5TI
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C12_2  and  O18_20
+REMARK    2  A    between atoms: C7_7  and  C8_9
+REMARK    3  A    between atoms: C5_8  and  C6_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4  5TI A   1      20.779  -6.932  36.516  0.00  0.00    +0.000 C 
+ATOM      2  C3  5TI A   1      20.273  -6.222  35.325  0.00  0.00    +0.000 C 
+ATOM      3  C5  5TI A   1      20.662  -4.726  35.113  0.00  0.00    +0.000 C 
+ATOM      4  C1  5TI A   1      19.690  -8.878  35.830  0.00  0.00    +0.000 C 
+ATOM      5  C2  5TI A   1      19.486  -6.949  34.446  0.00  0.00    +0.000 C 
+ATOM      6  O19 5TI A   1      19.390 -10.184  36.073  0.00  0.00    +0.000 OA
+ATOM      7  O20 5TI A   1      21.534  -6.268  37.407  0.00  0.00    +0.000 OA
+ATOM      8  O17 5TI A   1      18.985  -6.369  33.317  0.00  0.00    +0.000 OA
+ATOM      9  N15 5TI A   1      19.210  -8.256  34.718  0.00  0.00    +0.000 NA
+ATOM     10  N16 5TI A   1      20.468  -8.224  36.725  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH   3  12
+ATOM     11  C7  5TI A   1      22.625  -3.474  34.427  0.00  0.00    +0.000 C 
+ATOM     12  C6  5TI A   1      21.916  -4.411  34.241  0.00  0.00    +0.000 C 
+BRANCH  11  16
+ATOM     13  C12 5TI A   1      23.291  -0.700  31.145  0.00  0.00    +0.000 A 
+ATOM     14  C11 5TI A   1      22.415  -0.376  32.179  0.00  0.00    +0.000 A 
+ATOM     15  C13 5TI A   1      23.968  -1.920  31.166  0.00  0.00    +0.000 A 
+ATOM     16  C8  5TI A   1      22.875  -2.483  33.254  0.00  0.00    +0.000 A 
+ATOM     17  C10 5TI A   1      23.755  -2.809  32.219  0.00  0.00    +0.000 A 
+ATOM     18  C9  5TI A   1      22.206  -1.264  33.230  0.00  0.00    +0.000 A 
+BRANCH  13  20
+ATOM     19  C14 5TI A   1      24.801   0.472  29.630  0.00  0.00    +0.000 C 
+ATOM     20  O18 5TI A   1      23.481   0.189  30.111  0.00  0.00    +0.000 OA
+ENDBRANCH  13  20
+ENDBRANCH  11  16
+ENDBRANCH   3  12
+TORSDOF 3
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.231      9.899     13.635
+REMARK INTER + INTRA:          -6.867
+REMARK INTER:                  -6.358
+REMARK INTRA:                  -0.509
+REMARK UNBOUND:                -0.719
+REMARK  Name = 5TI
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C12_2  and  O18_20
+REMARK    2  A    between atoms: C7_7  and  C8_9
+REMARK    3  A    between atoms: C5_8  and  C6_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4  5TI A   1      19.828  -7.483  33.653  0.00  0.00    +0.000 C 
+ATOM      2  C3  5TI A   1      21.062  -7.371  34.456  0.00  0.00    +0.000 C 
+ATOM      3  C5  5TI A   1      22.196  -6.415  33.972  0.00  0.00    +0.000 C 
+ATOM      4  C1  5TI A   1      18.954  -9.005  35.191  0.00  0.00    +0.000 C 
+ATOM      5  C2  5TI A   1      21.126  -8.123  35.619  0.00  0.00    +0.000 C 
+ATOM      6  O19 5TI A   1      17.926  -9.819  35.558  0.00  0.00    +0.000 OA
+ATOM      7  O20 5TI A   1      19.721  -6.787  32.510  0.00  0.00    +0.000 OA
+ATOM      8  O17 5TI A   1      22.229  -8.071  36.421  0.00  0.00    +0.000 OA
+ATOM      9  N15 5TI A   1      20.076  -8.923  35.958  0.00  0.00    +0.000 NA
+ATOM     10  N16 5TI A   1      18.828  -8.292  34.046  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH   3  12
+ATOM     11  C7  5TI A   1      21.227  -4.322  34.729  0.00  0.00    +0.000 C 
+ATOM     12  C6  5TI A   1      22.212  -4.957  34.526  0.00  0.00    +0.000 C 
+BRANCH  11  16
+ATOM     13  C12 5TI A   1      20.841  -0.420  32.849  0.00  0.00    +0.000 A 
+ATOM     14  C11 5TI A   1      22.086  -0.884  33.268  0.00  0.00    +0.000 A 
+ATOM     15  C13 5TI A   1      19.708  -1.217  33.025  0.00  0.00    +0.000 A 
+ATOM     16  C8  5TI A   1      21.082  -2.931  34.048  0.00  0.00    +0.000 A 
+ATOM     17  C10 5TI A   1      19.833  -2.469  33.628  0.00  0.00    +0.000 A 
+ATOM     18  C9  5TI A   1      22.207  -2.134  33.867  0.00  0.00    +0.000 A 
+BRANCH  13  20
+ATOM     19  C14 5TI A   1      20.241   1.938  33.012  0.00  0.00    +0.000 C 
+ATOM     20  O18 5TI A   1      20.739   0.822  32.264  0.00  0.00    +0.000 OA
+ENDBRANCH  13  20
+ENDBRANCH  11  16
+ENDBRANCH   3  12
+TORSDOF 3
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.180      3.702      7.165
+REMARK INTER + INTRA:          -6.807
+REMARK INTER:                  -6.130
+REMARK INTRA:                  -0.677
+REMARK UNBOUND:                -0.719
+REMARK  Name = 5TI
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C12_2  and  O18_20
+REMARK    2  A    between atoms: C7_7  and  C8_9
+REMARK    3  A    between atoms: C5_8  and  C6_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4  5TI A   1      16.039 -11.176  38.717  0.00  0.00    +0.000 C 
+ATOM      2  C3  5TI A   1      16.194 -10.564  40.052  0.00  0.00    +0.000 C 
+ATOM      3  C5  5TI A   1      15.206 -10.970  41.190  0.00  0.00    +0.000 C 
+ATOM      4  C1  5TI A   1      17.875  -9.964  37.939  0.00  0.00    +0.000 C 
+ATOM      5  C2  5TI A   1      17.237  -9.665  40.216  0.00  0.00    +0.000 C 
+ATOM      6  O19 5TI A   1      18.704  -9.655  36.904  0.00  0.00    +0.000 OA
+ATOM      7  O20 5TI A   1      15.036 -12.042  38.503  0.00  0.00    +0.000 OA
+ATOM      8  O17 5TI A   1      17.453  -9.061  41.420  0.00  0.00    +0.000 OA
+ATOM      9  N15 5TI A   1      18.050  -9.384  39.158  0.00  0.00    +0.000 NA
+ATOM     10  N16 5TI A   1      16.878 -10.853  37.717  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH   3  12
+ATOM     11  C7  5TI A   1      16.756 -12.384  42.411  0.00  0.00    +0.000 C 
+ATOM     12  C6  5TI A   1      15.625 -12.130  42.144  0.00  0.00    +0.000 C 
+BRANCH  11  16
+ATOM     13  C12 5TI A   1      18.182 -16.428  41.682  0.00  0.00    +0.000 A 
+ATOM     14  C11 5TI A   1      17.469 -15.741  40.702  0.00  0.00    +0.000 A 
+ATOM     15  C13 5TI A   1      18.449 -15.811  42.905  0.00  0.00    +0.000 A 
+ATOM     16  C8  5TI A   1      17.277 -13.828  42.154  0.00  0.00    +0.000 A 
+ATOM     17  C10 5TI A   1      17.993 -14.514  43.138  0.00  0.00    +0.000 A 
+ATOM     18  C9  5TI A   1      17.016 -14.446  40.937  0.00  0.00    +0.000 A 
+BRANCH  13  20
+ATOM     19  C14 5TI A   1      18.406 -18.313  40.152  0.00  0.00    +0.000 C 
+ATOM     20  O18 5TI A   1      18.617 -17.710  41.434  0.00  0.00    +0.000 OA
+ENDBRANCH  13  20
+ENDBRANCH  11  16
+ENDBRANCH   3  12
+TORSDOF 3
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.136      2.384      3.781
+REMARK INTER + INTRA:          -6.755
+REMARK INTER:                  -6.174
+REMARK INTRA:                  -0.581
+REMARK UNBOUND:                -0.719
+REMARK  Name = 5TI
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C12_2  and  O18_20
+REMARK    2  A    between atoms: C7_7  and  C8_9
+REMARK    3  A    between atoms: C5_8  and  C6_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4  5TI A   1      16.025 -16.983  43.010  0.00  0.00    +0.000 C 
+ATOM      2  C3  5TI A   1      16.854 -16.473  44.121  0.00  0.00    +0.000 C 
+ATOM      3  C5  5TI A   1      18.219 -15.792  43.796  0.00  0.00    +0.000 C 
+ATOM      4  C1  5TI A   1      14.401 -17.686  44.532  0.00  0.00    +0.000 C 
+ATOM      5  C2  5TI A   1      16.346 -16.619  45.403  0.00  0.00    +0.000 C 
+ATOM      6  O19 5TI A   1      13.199 -18.288  44.746  0.00  0.00    +0.000 OA
+ATOM      7  O20 5TI A   1      16.477 -16.879  41.750  0.00  0.00    +0.000 OA
+ATOM      8  O17 5TI A   1      17.046 -16.168  46.484  0.00  0.00    +0.000 OA
+ATOM      9  N15 5TI A   1      15.137 -17.223  45.580  0.00  0.00    +0.000 NA
+ATOM     10  N16 5TI A   1      14.839 -17.569  43.256  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH   3  12
+ATOM     11  C7  5TI A   1      17.305 -13.605  43.271  0.00  0.00    +0.000 C 
+ATOM     12  C6  5TI A   1      18.244 -14.241  43.631  0.00  0.00    +0.000 C 
+BRANCH  11  16
+ATOM     13  C12 5TI A   1      17.765 -11.032  39.795  0.00  0.00    +0.000 A 
+ATOM     14  C11 5TI A   1      17.382 -12.364  39.645  0.00  0.00    +0.000 A 
+ATOM     15  C13 5TI A   1      17.993 -10.516  41.072  0.00  0.00    +0.000 A 
+ATOM     16  C8  5TI A   1      17.463 -12.676  42.033  0.00  0.00    +0.000 A 
+ATOM     17  C10 5TI A   1      17.845 -11.341  42.186  0.00  0.00    +0.000 A 
+ATOM     18  C9  5TI A   1      17.233 -13.184  40.760  0.00  0.00    +0.000 A 
+BRANCH  13  20
+ATOM     19  C14 5TI A   1      16.908 -10.224  37.660  0.00  0.00    +0.000 C 
+ATOM     20  O18 5TI A   1      17.913 -10.237  38.681  0.00  0.00    +0.000 OA
+ENDBRANCH  13  20
+ENDBRANCH  11  16
+ENDBRANCH   3  12
+TORSDOF 3
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.079      6.483     10.225
+REMARK INTER + INTRA:          -6.689
+REMARK INTER:                  -6.162
+REMARK INTRA:                  -0.527
+REMARK UNBOUND:                -0.719
+REMARK  Name = 5TI
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C12_2  and  O18_20
+REMARK    2  A    between atoms: C7_7  and  C8_9
+REMARK    3  A    between atoms: C5_8  and  C6_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4  5TI A   1      20.673  -6.915  36.371  0.00  0.00    +0.000 C 
+ATOM      2  C3  5TI A   1      20.406  -7.974  35.377  0.00  0.00    +0.000 C 
+ATOM      3  C5  5TI A   1      20.538  -9.468  35.807  0.00  0.00    +0.000 C 
+ATOM      4  C1  5TI A   1      20.195  -5.283  34.774  0.00  0.00    +0.000 C 
+ATOM      5  C2  5TI A   1      20.031  -7.564  34.106  0.00  0.00    +0.000 C 
+ATOM      6  O19 5TI A   1      20.096  -3.960  34.464  0.00  0.00    +0.000 OA
+ATOM      7  O20 5TI A   1      21.054  -7.259  37.612  0.00  0.00    +0.000 OA
+ATOM      8  O17 5TI A   1      19.759  -8.480  33.132  0.00  0.00    +0.000 OA
+ATOM      9  N15 5TI A   1      19.937  -6.232  33.833  0.00  0.00    +0.000 NA
+ATOM     10  N16 5TI A   1      20.561  -5.618  36.034  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH   3  12
+ATOM     11  C7  5TI A   1      18.371  -9.660  36.886  0.00  0.00    +0.000 C 
+ATOM     12  C6  5TI A   1      19.255 -10.204  36.303  0.00  0.00    +0.000 C 
+BRANCH  11  16
+ATOM     13  C12 5TI A   1      17.154 -11.235  40.752  0.00  0.00    +0.000 A 
+ATOM     14  C11 5TI A   1      17.715 -12.073  39.791  0.00  0.00    +0.000 A 
+ATOM     15  C13 5TI A   1      16.990  -9.876  40.477  0.00  0.00    +0.000 A 
+ATOM     16  C8  5TI A   1      17.942 -10.214  38.275  0.00  0.00    +0.000 A 
+ATOM     17  C10 5TI A   1      17.381  -9.371  39.237  0.00  0.00    +0.000 A 
+ATOM     18  C9  5TI A   1      18.106 -11.566  38.556  0.00  0.00    +0.000 A 
+BRANCH  13  20
+ATOM     19  C14 5TI A   1      15.464 -12.328  42.130  0.00  0.00    +0.000 C 
+ATOM     20  O18 5TI A   1      16.767 -11.755  41.967  0.00  0.00    +0.000 OA
+ENDBRANCH  13  20
+ENDBRANCH  11  16
+ENDBRANCH   3  12
+TORSDOF 3
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.066     13.521     16.499
+REMARK INTER + INTRA:          -6.672
+REMARK INTER:                  -6.142
+REMARK INTRA:                  -0.531
+REMARK UNBOUND:                -0.719
+REMARK  Name = 5TI
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C12_2  and  O18_20
+REMARK    2  A    between atoms: C7_7  and  C8_9
+REMARK    3  A    between atoms: C5_8  and  C6_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4  5TI A   1      22.656  -4.691  31.719  0.00  0.00    +0.000 C 
+ATOM      2  C3  5TI A   1      22.668  -4.578  33.192  0.00  0.00    +0.000 C 
+ATOM      3  C5  5TI A   1      23.111  -3.232  33.844  0.00  0.00    +0.000 C 
+ATOM      4  C1  5TI A   1      21.891  -6.889  31.885  0.00  0.00    +0.000 C 
+ATOM      5  C2  5TI A   1      22.261  -5.691  33.911  0.00  0.00    +0.000 C 
+ATOM      6  O19 5TI A   1      21.513  -8.034  31.252  0.00  0.00    +0.000 OA
+ATOM      7  O20 5TI A   1      23.054  -3.646  30.976  0.00  0.00    +0.000 OA
+ATOM      8  O17 5TI A   1      22.237  -5.667  35.275  0.00  0.00    +0.000 OA
+ATOM      9  N15 5TI A   1      21.885  -6.819  33.244  0.00  0.00    +0.000 NA
+ATOM     10  N16 5TI A   1      22.273  -5.835  31.125  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH   3  12
+ATOM     11  C7  5TI A   1      21.048  -1.993  33.522  0.00  0.00    +0.000 C 
+ATOM     12  C6  5TI A   1      22.004  -2.192  34.201  0.00  0.00    +0.000 C 
+BRANCH  11  16
+ATOM     13  C12 5TI A   1      20.286   2.073  32.182  0.00  0.00    +0.000 A 
+ATOM     14  C11 5TI A   1      21.554   1.511  32.052  0.00  0.00    +0.000 A 
+ATOM     15  C13 5TI A   1      19.249   1.324  32.738  0.00  0.00    +0.000 A 
+ATOM     16  C8  5TI A   1      20.766  -0.542  33.037  0.00  0.00    +0.000 A 
+ATOM     17  C10 5TI A   1      19.493   0.020  33.167  0.00  0.00    +0.000 A 
+ATOM     18  C9  5TI A   1      21.794   0.208  32.479  0.00  0.00    +0.000 A 
+BRANCH  13  20
+ATOM     19  C14 5TI A   1      18.833   3.724  31.127  0.00  0.00    +0.000 C 
+ATOM     20  O18 5TI A   1      20.068   3.366  31.759  0.00  0.00    +0.000 OA
+ENDBRANCH  13  20
+ENDBRANCH  11  16
+ENDBRANCH   3  12
+TORSDOF 3
+ENDMDL
